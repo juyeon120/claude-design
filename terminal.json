@@ -1,0 +1,52 @@
+{
+  "defaults": {
+    "colorScheme": "Paper Book",
+    "font": {
+      "face": "Courier New, Noto Serif KR, MesloLGM Nerd Font",
+      "weight": "semi-bold",
+      "cellWidth": "0.54",
+      "cellHeight": "1.45"
+    },
+    "padding": "28, 22, 28, 22",
+    "backgroundImageStretchMode": "uniformToFill",
+    "backgroundImageOpacity": 1.0,
+    "antialiasingMode": "cleartype"
+  },
+  "scheme": {
+    "name": "Paper Book",
+    "background": "#EBE2D0",
+    "foreground": "#2A2420",
+    "cursorColor": "#9A3412",
+    "selectionBackground": "#B9C7D9",
+    "black": "#2A2420",
+    "red": "#A3271F",
+    "green": "#2B6427",
+    "yellow": "#7A4A00",
+    "blue": "#1F4E94",
+    "purple": "#6D3591",
+    "cyan": "#0B5C69",
+    "white": "#463E36",
+    "brightBlack": "#62584B",
+    "brightRed": "#B0281E",
+    "brightGreen": "#2A6A25",
+    "brightYellow": "#824D00",
+    "brightBlue": "#1D55A8",
+    "brightPurple": "#7B369F",
+    "brightCyan": "#0A6170",
+    "brightWhite": "#352D27"
+  },
+  "theme": {
+    "name": "Paper Book",
+    "window": {
+      "applicationTheme": "light"
+    },
+    "tabRow": {
+      "background": "#D9CCB2FF",
+      "unfocusedBackground": "#E0D5BEFF"
+    },
+    "tab": {
+      "background": "terminalBackground",
+      "unfocusedBackground": "#00000000"
+    }
+  }
+}
