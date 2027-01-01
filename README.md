@@ -1,4 +1,4 @@
-# claude-design: 종이책 터미널 테마 (Paper Book)
+# paper-theme: 종이책 터미널 테마 (Paper Book)
 
 Windows Terminal과 Claude Code를 종이책처럼 바꾸는 커스텀 테마.
 
